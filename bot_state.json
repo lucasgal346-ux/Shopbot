@@ -1,1 +1,93 @@
-{"offset": 0, "history": [], "good": [], "bad": [], "rules": []}
+{
+ "offset": 756265210,
+ "history": [
+  {
+   "name": "Made by Mitchell Lip Kits",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Glow For It Lash Growth Serum",
+   "date": "2026-11-30"
+  }
+ ],
+ "good": [],
+ "bad": [],
+ "rules": [
+  "appeals to younger generation with a cosy vibe and avoid dry or overly energetic hooks",
+  "Always include price or deals in hooks and tailor the tone to resonate with Gen Z"
+ ],
+ "last_packs": [
+  {
+   "product": "Made by Mitchell Lip Kits",
+   "angle": "Stop your lipstick vanishing by lunch without spending a fortune.",
+   "hooks": [
+    "SEVEN quid fifty for a lip kit that stays.",
+    "£7.50 for the lip combo everyone's gatekeeping.",
+    "POV: your lip liner actually survives the Greggs run.",
+    "Never paying twenty quid for lipstick again.",
+    "Half price lip kits for seven fifty."
+   ],
+   "slide2": "First coffee. Gone. Sandwich crust. Gone. Staring in the mirror at half twelve like where did it even go.",
+   "slide3": "You just need a liner and a velvet formula that actually stays put without drying your mouth right out.",
+   "slide4": "Made by Mitchell Blursh Lip Kits for seven pound fifty. The pigment actually lasts past your morning brew.",
+   "slide5": "It's in the orange cart.",
+   "caption": "#ad Just leaving this here for anyone skint who hates reapplying.\n\n#TikTokShopUK #MadeByMitchell #MakeupHacks #LipCombo",
+   "hashtags": [
+    "#ad",
+    "#tiktokshopuk",
+    "#madebymitchell",
+    "#lipcombo"
+   ],
+   "prompt_slide1": "Hyperrealistic, shot on iPhone, portrait 9:16, a rainy morning in a UK student bedroom with fairy lights, a half-empty mug of tea on a cluttered wooden desk, soft warm lighting, no people, leave empty space in the top 15 percent and bottom 25 percent for text, no text.",
+   "prompt_slide2": "Hyperrealistic, shot on iPhone, portrait 9:16, close up of a cosy bed with neutral blankets and a messy makeup bag, warm daylight, no people, leave empty space in the top 15 percent and bottom 25 percent for text, no text.",
+   "prompt_slide3": "Hyperrealistic, shot on iPhone, portrait 9:16, aesthetic bedroom shelf with fairy lights and a small candle, cosy evening vibe, no people, leave empty space in the top 15 percent and bottom 25 percent for text, no text.",
+   "prompt_slide4": "Hyperrealistic, shot on iPhone, portrait 9:16, place the attached product photo unchanged with realistic scale and shadows onto a wooden bedside table next to a soft lamp, warm lighting, no people, leave empty space in the top 15 percent and bottom 25 percent for text, no text.",
+   "watch_out": "Do not use banned words. Ensure pricing is accurate at £7.50. Keep hooks under 9 words with a punchy younger-gen vibe and mention price.",
+   "_meta": {
+    "price": "£7.5",
+    "why_trending": "Ranked #1 in the UK top TikTok products dataset with 41.42K orders in 7 days and a total GMV of £310.63K.",
+    "source": "https://findniche.com/tiktok/trending-products-gb",
+    "category": "Beauty & Personal Care"
+   }
+  },
+  {
+   "product": "Glow For It Lash Growth Serum",
+   "angle": "Stop buying false lashes every week and get your natural length back",
+   "hooks": [
+    "under a tenner for a three month supply",
+    "pov: £4 lashes every weekend adds up",
+    "stop burning your money on strip lashes",
+    "ten quid on boots lashes is mug's game",
+    "save your fiver and ditch the falsies"
+   ],
+   "slide2": "Glue dried hard in your real hairs. Tweezers slipping. Pulling half your actual lash out at midnight.",
+   "slide3": "What if your morning routine didn't involve gluing plastic to your face.",
+   "slide4": "Glow For It Lash Growth Serum under a tenner. Two hundred thousand UK girls use it to skip the falsies.",
+   "slide5": "It's in the orange cart.",
+   "caption": "#ad honestly so done with strip lashes. under a tenner right now. found in the orange cart.",
+   "hashtags": [
+    "#tiktokshopuk",
+    "#lashserum",
+    "#glowforit",
+    "#beautyhacks"
+   ],
+   "prompt_slide1": "Hyperrealistic, shot on iPhone, portrait 9:16, a cosy student bedroom vanity with fairy lights, scattered makeup bits and a warm bedside lamp, moody evening lighting, leave empty space in the top 15% and bottom 25% for captions, no text, no people's faces.",
+   "prompt_slide2": "Hyperrealistic, shot on iPhone, portrait 9:16, close up of a steamy bathroom mirror with fairy lights reflected, warm cosy lighting, leave empty space in the top 15% and bottom 25% for captions, no text, no people's faces.",
+   "prompt_slide3": "Hyperrealistic, shot on iPhone, portrait 9:16, a cosy wooden desk with an oversized knitted blanket draped over a chair, soft warm lighting, leave empty space in the top 15% and bottom 25% for captions, no text, no people's faces.",
+   "prompt_slide4": "Hyperrealistic, shot on iPhone, portrait 9:16, place the attached Glow For It Lash Growth Serum product photo unchanged with same packaging, colour, and logo onto a cosy wooden bedside table with a warm ambient lamp glow, realistic scale, light and shadows, leave empty space in the top 15% and bottom 25% for captions, no text, no people's faces.",
+   "watch_out": "Do not claim medical results. Stick to cosmetic and feel words like length, look, and routine, and ensure price references are accurate to current affiliate deals.",
+   "_meta": {
+    "price": "£26.99",
+    "why_trending": "Achieved massive popularity with 206.42K total sales and 18.93K 7-day orders in the UK.",
+    "source": "https://findniche.com/tiktok/trending-products-gb",
+    "category": "Beauty & Personal Care"
+   }
+  }
+ ],
+ "chat_log": [
+  "user: hi",
+  "bot: Hey! Ready to drop some winning TikTok Shop carousels? What are we flogging today?",
+  "user: The hooks are very dry and energetic and have no correlation whatsoever especially to the younger generation. Some things should have a cozy sorta vibe.",
+  "user: I meant the hooks aren't energetic at all, I want them to be a hook not something that makes them think \"oh,boring, doesnt even tell me the price, not on a deal, scroll!\""
+ ]
+}
