@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "*/10 * * * *"   # listen in 10-minute windows, back to back
     - cron: "7 8 * * *"      # daily drop at about 8am UK
+  push:
+    branches: [main]
+    paths: ["run.txt"]          # edit run.txt (a number) to send that many packs now
   workflow_dispatch:
     inputs:
       count:
@@ -35,7 +38,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Run
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.count }}" != "0" ]; then
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python shopbot.py --daily "$(tr -dc 0-9 < run.txt | head -c 2)"
+            python shopbot.py --window 420
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.count }}" != "0" ]; then
             python shopbot.py --daily "${{ inputs.count }}"
           elif [ "${{ github.event.schedule }}" = "7 8 * * *" ]; then
             [ "$DAILY_COUNT" != "0" ] && python shopbot.py --daily "$DAILY_COUNT" || true
