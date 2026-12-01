@@ -5,19 +5,23 @@ B = "https://findniche.com"
 s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0 Chrome/131"
 h = s.get(B + "/tiktok/trending-products-gb", timeout=20).text
 js = set(re.findall(r'(/_nuxt/[\w.-]+\.js)', h))
-main = [s.get(B + j, timeout=20).text for j in list(js)]
-for t in main:
-    js |= {"/_nuxt/" + x for x in re.findall(r'"([\w.-]+\.js)"', t)}
+seen = set()
+for _ in range(3):
+    for j in list(js - seen):
+        seen.add(j)
+        try:
+            t = s.get(B + j, timeout=20).text
+        except Exception:
+            continue
+        js |= {"/_nuxt/" + x for x in re.findall(r'["/]([\w-]{6,}\.js)"', t)}
 def g(j):
     try: return j, s.get(B + j, timeout=20).text
     except Exception: return j, ""
 out = [f"{len(js)} chunks"]
 with ThreadPoolExecutor(10) as ex:
     for j, t in ex.map(g, sorted(js)):
-        for m in re.finditer(r'.{0,160}(?:/api/|api\.|trending|pageSize|page_size|pageNum|ranking).{0,200}', t):
-            seg = m.group(0)
-            if re.search(r'api|page|rank|country|region', seg, re.I) and 'tiktok' in t.lower():
-                out.append(f"--- {j}: {seg}")
-open("debug/probe.txt", "w").write("\n".join(out[:400]))
+        for m in re.finditer(r'.{0,200}(?:\$fetch\(|useFetch\(|fetch\(|/api/|baseURL|apiBase|api_base|\.findniche\.com).{0,260}', t):
+            out.append(f"--- {j}: {m.group(0)}")
+open("debug/probe.txt", "w").write("\n".join(out[:600]))
 for c in (["git","add","debug"],["git","-c","user.name=shopbot","-c","user.email=shopbot@users.noreply.github.com","commit","-qm","probe"],["git","pull","-q","--rebase"],["git","push","-q"]):
     subprocess.run(c)
