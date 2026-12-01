@@ -5,7 +5,7 @@ on:
     - cron: "*/15 * * * *"    # watchdog: if the bot isn't running, start it (a running one is never interrupted)
   push:
     branches: [main]
-    paths: ["run.txt"]         # put a number in run.txt to send that many packs now, or "refresh" to rebuild the product list
+    paths: ["run.txt"]         # a number = send that many packs now, "refresh" = rebuild product list; commit message "[start]" = (re)start the bot
   workflow_dispatch:
     inputs:
       count:
@@ -14,11 +14,12 @@ on:
 
 concurrency:
   # one always-on listener; one-off jobs run beside it
-  group: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.count != '0')) && 'oneshot' || 'listener' }}
+  group: ${{ ((github.event_name == 'push' && !contains(github.event.head_commit.message, '[start]')) || (github.event_name == 'workflow_dispatch' && inputs.count != '0')) && 'oneshot' || 'listener' }}
   cancel-in-progress: false
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   bot:
@@ -38,8 +39,12 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Run
+        id: run
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          echo "start=$(date +%s)" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ contains(github.event.head_commit.message, '[start]') }}" = "true" ]; then
+            python shopbot.py --window 20700
+          elif [ "${{ github.event_name }}" = "push" ]; then
             if grep -qi refresh run.txt; then python shopbot.py --refresh
             else python shopbot.py --daily "$(tr -dc 0-9 < run.txt | head -c 2)"; fi
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.count }}" != "0" ]; then
@@ -47,3 +52,10 @@ jobs:
           else
             python shopbot.py --window 20700   # ~5h45m, then the queued watchdog run takes over
           fi
+      - name: Hand over to the next run (keeps it 24/7)
+        if: always() && steps.run.outputs.start != '' && (github.event_name == 'schedule' || inputs.count == '0' || contains(github.event.head_commit.message, '[start]'))
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ran=$(( $(date +%s) - ${{ steps.run.outputs.start }} ))
+          if [ "$ran" -gt 600 ]; then gh workflow run bot.yml -R "${{ github.repository }}" -f count=0; else echo "Ran only ${ran}s - not restarting (check the error above)"; fi
