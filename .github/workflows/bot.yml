@@ -40,7 +40,8 @@ jobs:
       - name: Run
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            if grep -qi refresh run.txt; then python shopbot.py --refresh
+            if grep -qi probe run.txt; then python probe.py
+            elif grep -qi refresh run.txt; then python shopbot.py --refresh
             else python shopbot.py --daily "$(tr -dc 0-9 < run.txt | head -c 2)"; fi
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.count }}" != "0" ]; then
             python shopbot.py --daily "${{ inputs.count }}"
