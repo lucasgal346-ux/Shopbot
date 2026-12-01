@@ -83,7 +83,7 @@ FN_PAGES = {  # FindNiche UK rankings (top sellers by 7-day orders)
     "Jewellery": "trending-jewelry-accessories-and-derivatives-products-gb",
     "Home Improvement": "trending-home-improvement-products-gb",
 }
-FN_MAX_PAGES = int(os.getenv("FN_MAX_PAGES", "5"))
+FN_MAX_PAGES = int(os.getenv("FN_MAX_PAGES", "1"))  # pages 2+ need a FindNiche login
 ARTICLE_SOURCES = [
     "https://cruva.com/blog/viral-tiktok-shop-products",
     "https://viralcatcher.com/trending",
