@@ -1108,7 +1108,7 @@ def main() -> None:
     DRY = a.dry
     if DRY:
         s = {**load_state(), "offset": 0, "history": [], "last_packs": [], "chat_log": []}
-        sample = (ROOT / "debug" / "sample_All .html")
+        sample = (ROOT / "debug" / "sample_All.html")
         print("parser test rows:", len(parse_findniche(sample.read_text(), "All")) if sample.exists() else "no sample")
         global DB_FILE
         DB_FILE = Path("/tmp/fake_db.json")
