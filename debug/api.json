@@ -1,0 +1,36 @@
+{
+ "trending-products-gb": {
+  "status": 200,
+  "top_keys": [
+   "code",
+   "message"
+  ],
+  "content_keys": [
+   "code",
+   "message"
+  ],
+  "n_products": 0,
+  "first": [],
+  "other": {
+   "code": "20001",
+   "message": "no login"
+  }
+ },
+ "trending-beauty-and-personal-care-products-gb": {
+  "status": 200,
+  "top_keys": [
+   "code",
+   "message"
+  ],
+  "content_keys": [
+   "code",
+   "message"
+  ],
+  "n_products": 0,
+  "first": [],
+  "other": {
+   "code": "20001",
+   "message": "no login"
+  }
+ }
+}
