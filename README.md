@@ -39,7 +39,8 @@ It also sends 5 packs automatically every morning at about 8am. Set the repo var
 6. Message your bot `/help`.
 
 ## Good to know
-- The bot is online in back-to-back 10-minute windows. GitHub sometimes starts them a few minutes late, so a reply can take up to about 5 minutes. Your messages wait in Telegram and get answered when it comes back.
-- Only your chat ID can use it.
-- It finds trends from public sources (FindNiche, Cruva, FastMoss, ViralCatcher, search). Commission isn't public, so check it in the TikTok Shop app.
-- If the laptop is on and you'd rather run it there: set the 3 keys as environment variables and run `python shopbot.py`.
+- **Always on:** each GitHub run listens for about 5h45m. A watchdog restarts it every 15 minutes if it isn't running, so it's online 24/7 apart from a short handover gap every ~6 hours.
+- **Product knowledge:** it keeps a database of UK TikTok Shop best sellers across about 25 categories (FindNiche UK rankings: real listing photos, price, 7-day and total sales), plus trend articles. It refreshes every 6 hours and tracks which products are rising. Send `/db` to see what it knows.
+- **Each pack comes with:** the product's listing photo, an extra product photo when one can be found, and a TikTok Shop-style listing card made from the real price and sales numbers. TikTok blocks bots from screenshotting its real listings, so for the actual screenshot use the app.
+- **Only your chat ID can use it.** Commission isn't public, so check it in the TikTok Shop app.
+- **Manual runs:** put a number in `run.txt` to get that many packs now, or `refresh` to rebuild the product list.
