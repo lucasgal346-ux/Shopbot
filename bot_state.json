@@ -1,5 +1,5 @@
 {
- "offset": 756265210,
+ "offset": 756265213,
  "history": [
   {
    "name": "Made by Mitchell Lip Kits",
@@ -8,6 +8,14 @@
   {
    "name": "Glow For It Lash Growth Serum",
    "date": "2026-11-30"
+  },
+  {
+   "name": "KGG Creative Student DIY Printer Pen Kit",
+   "date": "2026-12-01"
+  },
+  {
+   "name": "JOYTUTUS Car Clip On Fan with LED Display",
+   "date": "2026-12-01"
   }
  ],
  "good": [],
@@ -82,12 +90,83 @@
     "source": "https://findniche.com/tiktok/trending-products-gb",
     "category": "Beauty & Personal Care"
    }
+  },
+  {
+   "product": "KGG Creative Student DIY Printer Pen Kit",
+   "angle": "Struggling to make cute notes for uni without spending a fortune",
+   "hooks": [
+    "UNI notes taking up all your loan",
+    "POV: £12.86 printer pen and your notes finally match",
+    "Stop buying aesthetic highlighters every week",
+    "Why are uni supplies actually £50",
+    "Nobody tells you this about £12 printer pens"
+   ],
+   "slide2": "Highlighters bleeding through the page. Fancy stationery draining your student loan before week three.",
+   "slide3": "You just need something that prints direct to paper without a bulky desk setup.",
+   "slide4": "The KGG Creative Student DIY Printer Pen Kit is sitting at twelve pounds eighty-six on the app.",
+   "slide5": "Orange cart. Go look.",
+   "caption": "#ad Uni notes just got way cheaper.\n\n#tiktokshopuk #studentessentials #unilife #stationery",
+   "hashtags": [
+    "#tiktokshopuk",
+    "#studentessentials",
+    "#unilife",
+    "#stationery"
+   ],
+   "prompt_slide1": "Shot on iPhone, cozy student bedroom in a UK halls of residence, messy desk with scattered revision notes and fairy lights, warm ambient lighting, portrait 9:16, empty space in top 15% and bottom 25%, no text, no people's faces",
+   "prompt_slide2": "Shot on iPhone, close-up of a student writing in a notebook with pastel pens, natural window light on a rainy UK afternoon, portrait 9:16, empty space in top 15% and bottom 25%, no text, no people's faces",
+   "prompt_slide3": "Shot on iPhone, minimalist wooden desk setup in a UK uni room with a half-empty mug of tea, soft evening lighting, portrait 9:16, empty space in top 15% and bottom 25%, no text, no people's faces",
+   "prompt_slide4": "Shot on iPhone, place the attached KGG Creative Student DIY Printer Pen Kit product photo unchanged with realistic scale and shadows on a clean student desk next to a notebook, portrait 9:16, empty space in top 15% and bottom 25%, no text, no people's faces",
+   "watch_out": "Avoid health, medical, or permanent lifestyle-changing claims. Stick strictly to the £12.86 price point and do not invent personal use or extra features.",
+   "_meta": {
+    "price": "£12.86",
+    "why_trending": "Ranked 4th on FindNiche TikTok product research with 11,38K units sold in 7 days.",
+    "source": "https://findniche.com/tiktok/trending-products-gb",
+    "category": "Toys & Hobbies"
+   }
+  },
+  {
+   "product": "JOYTUTUS Car Clip On Fan with LED Display",
+   "angle": "Stop sweating through your commute for under a fiver.",
+   "hooks": [
+    "Car fan for £3.53? Yes actually.",
+    "POV: sweating through the morning commute.",
+    "Your car AC broke for £3.53.",
+    "Stop arriving to work dripping sweat.",
+    "Why is the car an oven?"
+   ],
+   "slide2": "Stuck on the M25. Windows down doing nothing. Makeup melting before you even park.",
+   "slide3": "You just need actual air moving on your face. Not lukewarm breeze from the dashboard.",
+   "slide4": "JOYTUTUS Clip On Fan. Has an LED display. Costs £3.53 on TikTok Shop.",
+   "slide5": "It's in the orange cart.",
+   "caption": "#ad Just got this for the motor and it actually saves lives on the morning crawl. £3.53 well spent.",
+   "hashtags": [
+    "#tiktokshopuk",
+    "#carhacks",
+    "#commute",
+    "#carfinds"
+   ],
+   "prompt_slide1": "Hyperrealistic, shot on iPhone, portrait 9:16, inside a standard UK car dashboard on a grey rainy morning, steering wheel in view, foggy windshield, warm cosy interior lighting, no people, empty space at top and bottom.",
+   "prompt_slide2": "Hyperrealistic, shot on iPhone, portrait 9:16, close up of car dashboard buttons and vents, afternoon traffic blur through the windscreen, moody UK weather, no people, empty space at top and bottom.",
+   "prompt_slide3": "Hyperrealistic, shot on iPhone, portrait 9:16, driver seat view looking towards the center console, overcast day outside, cosy ambient light inside, no people, empty space at top and bottom.",
+   "prompt_slide4": "Hyperrealistic, shot on iPhone, portrait 9:16, seamlessly place the attached JOYTUTUS Car Clip On Fan with LED Display clipped securely onto a car air vent, realistic scale and shadows, no people, empty space at top and bottom.",
+   "watch_out": "Do not claim it cools the entire car down instantly, only that it provides targeted airflow.",
+   "_meta": {
+    "price": "£3.53",
+    "why_trending": "Ranked 5th on FindNiche UK data with 11,35K 7-day orders and £40.06K GMV.",
+    "source": "https://findniche.com/tiktok/trending-products-gb",
+    "category": "Automotive & Motorcycle"
+   }
   }
  ],
  "chat_log": [
   "user: hi",
   "bot: Hey! Ready to drop some winning TikTok Shop carousels? What are we flogging today?",
   "user: The hooks are very dry and energetic and have no correlation whatsoever especially to the younger generation. Some things should have a cozy sorta vibe.",
-  "user: I meant the hooks aren't energetic at all, I want them to be a hook not something that makes them think \"oh,boring, doesnt even tell me the price, not on a deal, scroll!\""
+  "user: I meant the hooks aren't energetic at all, I want them to be a hook not something that makes them think \"oh,boring, doesnt even tell me the price, not on a deal, scroll!\"",
+  "user: Give me prompts for a video generation with gemini for the manella hazelnut spread.",
+  "bot: Gemini's a bit more text/story-focused, but try a prompt like: 'POV: you're eating Manella hazelnut spread straight from the jar at 2am, aesthetic lighting, close up of the drip, trending TikTok style",
+  "user: Hi",
+  "bot: Alright! What are we working on now?",
+  "user: Find me 2 trending gifts under 20 quid on a flash sale"
  ]
 }
