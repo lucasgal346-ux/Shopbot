@@ -88,6 +88,10 @@
   {
    "name": "Luxurious Satin Pillowcases – Ultra-Smooth, Skin & Hair-Friendly, Available in 9 Colors and Packs of 2",
    "date": "2026-12-04"
+  },
+  {
+   "name": "Cute Monster Collectible Blind Box V3",
+   "date": "2026-12-04"
   }
  ],
  "good": [],
@@ -97,43 +101,6 @@
   "Always include price or deals in hooks and tailor the tone to resonate with Gen Z"
  ],
  "last_packs": [
-  {
-   "product": "Luxurious Satin Pillowcases",
-   "angle": "Getting smooth hair and skin on a £4.49 budget for your Sunday reset",
-   "hooks": [
-    "Two satin cases for £4.49.",
-    "Four-forty-nine for satin. Seriously.",
-    "I refuse to pay twenty quid.",
-    "Cotton is wrecking your hair.",
-    "Stop sleeping on rough cotton."
-   ],
-   "slide2": "Bedhead so loud in the morning you need a hat just to make toast.",
-   "slide3": "Switching the fabric makes the morning routine actually work without buying expensive serums.",
-   "slide4": "These £4.49 satin pillowcases give the luxury aesthetic and keep hair smooth.",
-   "slide5": "It is in the orange cart.",
-   "caption": "#ad Sunday reset sorted for less than a pint.\n#tiktokshopuk #satinpillowcase #sundayreset #bedroomdecor",
-   "hashtags": [
-    "#tiktokshopuk",
-    "#satinpillowcase",
-    "#sundayreset",
-    "#bedroomdecor"
-   ],
-   "prompt_slide1": "Shot on iPhone, portrait 9:16, cozy UK bedroom on a frosty December morning, unmade aesthetic bed with neutral tones, empty space top 15% and bottom 25%, no text, no faces, hyperrealistic.",
-   "prompt_slide2": "Shot on iPhone, portrait 9:16, messy bedsheets in soft morning light, cozy duvet, empty space top 15% and bottom 25%, no text, no faces, hyperrealistic.",
-   "prompt_slide3": "Shot on iPhone, portrait 9:16, minimalist bedroom setup with warm ambient fairy lights, neutral aesthetic, empty space top 15% and bottom 25%, no text, no faces, hyperrealistic.",
-   "prompt_slide4": "Shot on iPhone, portrait 9:16, cozy UK bedroom setup, place the attached product photo unchanged into the scene with realistic scale light and shadows on the bed, empty space top 15% and bottom 25%, no text, no faces, hyperrealistic.",
-   "watch_out": "Do not claim any medical hair growth benefits, keep it strictly to cosmetic feel and smooth aesthetics, and ensure all hooks stay strictly under 8 words.",
-   "_meta": {
-    "price": "£4.49",
-    "sales_7d": 1210.0,
-    "total_sales": 7450.0,
-    "note": "",
-    "why": "These luxurious satin pillowcases are an absolute staple for self-care routines, targeting Gen Z aesthetics and hair/skin health visibly. At £4.49, they provide a clean, high-end look for lifestyle carousels without breaking the bank.",
-    "source": "FindNiche UK ranking",
-    "image": "https://p16-oec-eu-common-useast2a.ibyteimg.com/tos-useast2a-i-tulkllf4y5-euttp/671d3351ba204504ad78812c3b32e212~tplv-tulkllf4y5-resize-jpeg:800:800.jpeg?dr=11262&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
-    "name": "Luxurious Satin Pillowcases – Ultra-Smooth, Skin & Hair-Friendly, Available in 9 Colors and Packs of 2"
-   }
-  },
   {
    "product": "Ridiculously Rich Build Your Own Cake and Sweet Treat Box",
    "angle": "satisfying sweet cravings at home for just £3.33 without leaving the warm blanket",
@@ -317,6 +284,43 @@
     "source": "FindNiche UK ranking",
     "image": "https://p16-oec-eu-common-useast2a.ibyteimg.com/tos-useast2a-i-tulkllf4y5-euttp/671d3351ba204504ad78812c3b32e212~tplv-tulkllf4y5-resize-jpeg:800:800.jpeg?dr=11262&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
     "name": "Luxurious Satin Pillowcases – Ultra-Smooth, Skin & Hair-Friendly, Available in 9 Colors and Packs of 2"
+   }
+  },
+  {
+   "product": "Cute Monster Collectible Blind Box V3",
+   "angle": "satisfying cheap unboxing dopamine for six ninety nine",
+   "hooks": [
+    "POV: £6.99 for a little desk dopamine",
+    "£6.99 to make your desk cozy",
+    "Spent £6.99 on the cutest desk buddy",
+    "£6.99 blind boxes for cozy desks",
+    "Why your cozy desk needs £6.99 boxes"
+   ],
+   "slide2": "December desk looks dead. Studying or working in the dark. You need a little guy staring back at you.",
+   "slide3": "Opening parcels is the only good thing about winter. No boring stationery. Just pure desk clutter.",
+   "slide4": "Cute Monster Collectible Blind Box V3. £6.99. Thousands sold this week for a reason.",
+   "slide5": "Orange cart. Go look.",
+   "caption": "#ad £6.99 for a little desk monster is honestly so real for December.",
+   "hashtags": [
+    "#tiktokshopuk",
+    "#blindbox",
+    "#cutemonster",
+    "#desksetup"
+   ],
+   "prompt_slide1": "shot on iPhone, hyperrealistic portrait 9:16, messy student desk with fairy lights and a steaming mug of tea, empty space in top 15% and bottom 25%, no people's faces, no text",
+   "prompt_slide2": "shot on iPhone, hyperrealistic portrait 9:16, close up of a laptop keyboard and a cold grey window with winter rain in a UK room, empty space in top 15% and bottom 25%, no people's faces, no text",
+   "prompt_slide3": "shot on iPhone, hyperrealistic portrait 9:16, wooden shelf with small fairy lights and scattered cute items, empty space in top 15% and bottom 25%, no people's faces, no text",
+   "prompt_slide4": "shot on iPhone, hyperrealistic portrait 9:16, place the attached product photo of the Cute Monster Collectible Blind Box V3 unchanged with realistic scale and shadows on a messy bedroom desk next to fairy lights, empty space in top 15% and bottom 25%, no people's faces, no text",
+   "watch_out": "Do not use fake scarcity words. Do not claim medical or mental health benefits from toys.",
+   "_meta": {
+    "price": "£6.99",
+    "sales_7d": 3530.0,
+    "total_sales": 3530.0,
+    "note": "",
+    "why": "The Cute Monster Collectible Blind Box V3 priced at £6.99 taps right into Gen Z unboxing and collectible culture, offering vibrant, highly visual imagery for a trendy carousel.",
+    "source": "FindNiche UK ranking",
+    "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/e817693ac6a34d2680e49ab613d6084f~tplv-t5fjg24jzw-resize-jpeg:800:800.jpeg?dr=11205&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
+    "name": "Cute Monster Collectible Blind Box V3"
    }
   }
  ],
