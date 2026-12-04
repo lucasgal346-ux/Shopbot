@@ -92,6 +92,10 @@
   {
    "name": "Cute Monster Collectible Blind Box V3",
    "date": "2026-12-04"
+  },
+  {
+   "name": "Extra Deep Premium Quality Microfiber Fitted Bed Sheets - Available in 25cm & 40cm Deep Options, Ultra Soft, Wrinkle-Free & Elastic",
+   "date": "2026-12-04"
   }
  ],
  "good": [],
@@ -101,43 +105,6 @@
   "Always include price or deals in hooks and tailor the tone to resonate with Gen Z"
  ],
  "last_packs": [
-  {
-   "product": "Ridiculously Rich Build Your Own Cake and Sweet Treat Box",
-   "angle": "satisfying sweet cravings at home for just £3.33 without leaving the warm blanket",
-   "hooks": [
-    "POV: £3.33 cake on the sofa.",
-    "If your 11pm sweet tooth's back, stop.",
-    "I refuse to pay £6 for cake.",
-    "£3.33 a slice for sofa nights.",
-    "Midnight cravings fixed for £3.33."
-   ],
-   "slide2": "December nights on the sofa with zero snacks in the house. Too cold to walk to the shop. Just scrolling.",
-   "slide3": "Building your own box of six massive brownie and cake slices from the blanket.",
-   "slide4": "The Ridiculously Rich cake box delivered right to your door. Six slices for £3.33.",
-   "slide5": "Orange cart. Go look.",
-   "caption": "#ad Midnight sweet cravings sorted from the sofa for barely anything.\n\n#tiktokshopuk #cakebox #sweettooth #snackhack",
-   "hashtags": [
-    "#tiktokshopuk",
-    "#cakebox",
-    "#sweettooth",
-    "#snackhack"
-   ],
-   "prompt_slide1": "Shot on iPhone, cozy UK living room at night with dim fairy lights and a warm blanket on the sofa, portrait 9:16, empty space in top 15% and bottom 25%, hyperrealistic, no text, no faces",
-   "prompt_slide2": "Shot on iPhone, rainy UK window pane with warm indoor lighting, empty space in top 15% and bottom 25%, portrait 9:16, hyperrealistic, no text, no faces",
-   "prompt_slide3": "Shot on iPhone, soft warm bedroom lighting with a smartphone glowing on a duvet, empty space in top 15% and bottom 25%, portrait 9:16, hyperrealistic, no text, no faces",
-   "prompt_slide4": "Shot on iPhone, realistic placement of the attached Ridiculously Rich cake box unchanged on a cozy wooden coffee table with realistic scale, light and shadows, portrait 9:16, empty space in top 15% and bottom 25%, hyperrealistic, no text, no faces",
-   "watch_out": "Do not claim health benefits or meal replacement properties. Keep pricing at £3.33 as stated in facts.",
-   "_meta": {
-    "price": "£3.33",
-    "sales_7d": 11410.0,
-    "total_sales": 323710.0,
-    "note": "",
-    "why": "The build-your-own cake and sweet treat box offers massive visual appeal with colourful slices that look amazing in a photo carousel. At an unbeatable price of £3.33 with thousands sold weekly, it triggers instant foodie cravings.",
-    "source": "FindNiche UK ranking",
-    "image": "https://p16-oec-eu-common-useast2a.ibyteimg.com/tos-useast2a-i-tulkllf4y5-euttp/0f025f9f5211458481ef90b3d2c46458~tplv-tulkllf4y5-resize-jpeg:800:800.jpeg?dr=11262&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
-    "name": "Ridiculously Rich Build Your Own Cake and Sweet Treat Box - Select 6, 9, or 15 Slices"
-   }
-  },
   {
    "product": "Double Sided Cooling Blanket",
    "angle": "Surviving stuffy rooms under £9 without waking up in a sweat",
@@ -321,6 +288,43 @@
     "source": "FindNiche UK ranking",
     "image": "https://p16-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/e817693ac6a34d2680e49ab613d6084f~tplv-t5fjg24jzw-resize-jpeg:800:800.jpeg?dr=11205&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
     "name": "Cute Monster Collectible Blind Box V3"
+   }
+  },
+  {
+   "product": "Extra Deep Premium Quality Microfiber Fitted Bed Sheets",
+   "angle": "Getting an aesthetic bedroom makeover and fixing untidy fitted sheets on a tiny budget",
+   "hooks": [
+    "Two quid. Still doesn't pop off.",
+    "£1.81 and the corners never ping off.",
+    "Under two quid for actually cosy bedding.",
+    "£1.81 so your bed stays properly tucked.",
+    "Two quid and your mattress stays covered."
+   ],
+   "slide2": "Waking up freezing at 3am because the corner pinged off and exposed the bare mattress.",
+   "slide3": "You do not need to spend forty quid just to make your bed look tidy and stay put.",
+   "slide4": "These microfiber fitted sheets are 40cm deep, feel super soft, and cost just £1.81 on TikTok Shop right now.",
+   "slide5": "Orange cart. Go look.",
+   "caption": "#ad Bed sheets under two quid actually exist. Perfect for the winter room reset.\n\n#tiktokshopuk #bedroomdecor #budgetliving #homefinds",
+   "hashtags": [
+    "#tiktokshopuk",
+    "#bedroomdecor",
+    "#budgetliving",
+    "#homefinds"
+   ],
+   "prompt_slide1": "Shot on iPhone, hyperrealistic portrait 9:16, cosy winter bedroom in a UK flat with fairy lights and a messy unmade bed, neutral tones, empty space top and bottom for text, no people, no text",
+   "prompt_slide2": "Shot on iPhone, hyperrealistic portrait 9:16, close up of a loose white bed sheet corner popping off a mattress in a British bedroom, cold winter morning light, empty space top and bottom, no people, no text",
+   "prompt_slide3": "Shot on iPhone, hyperrealistic portrait 9:16, neatly folded soft grey microfiber fabric on a wooden floor, warm aesthetic lighting, winter vibe, empty space top and bottom, no people, no text",
+   "prompt_slide4": "Shot on iPhone, hyperrealistic portrait 9:16, place the attached product photo unchanged with realistic scale and shadows onto a crisp neutral bed in a cosy UK bedroom, empty space top and bottom, no people, no text",
+   "watch_out": "Avoid health claims and fake urgency. Ensure the price £1.81 is stated accurately and hooks do not exceed 8 words.",
+   "_meta": {
+    "price": "£1.81",
+    "sales_7d": 659.0,
+    "total_sales": 118570.0,
+    "note": "",
+    "why": "At only £1.81, the Extra Deep Premium Quality Microfiber Fitted Bed Sheets boast massive sales and allow for aesthetic bedroom makeover slide carousels highlighting an incredible budget deal.",
+    "source": "FindNiche UK ranking",
+    "image": "https://p16-oec-eu-common-useast2a.ibyteimg.com/tos-useast2a-i-tulkllf4y5-euttp/88494ad2ef3f45d481ff63635ccb4a0c~tplv-tulkllf4y5-resize-jpeg:800:800.jpeg?dr=11262&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
+    "name": "Extra Deep Premium Quality Microfiber Fitted Bed Sheets - Available in 25cm & 40cm Deep Options, Ultra Soft, Wrinkle-Free & Elastic"
    }
   }
  ],
