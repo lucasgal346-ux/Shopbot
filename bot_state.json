@@ -104,6 +104,10 @@
   {
    "name": "Assorted Flavoured Cookie Pies for Cookie Lovers - Fresh Baked Product",
    "date": "2026-12-05"
+  },
+  {
+   "name": "Creative Scene Sticker Book, 30pcs/set 3D Sticker Book, DIY Decorative Sticker Book, DIY Decals for Water Bottle, Laptop, Phone Case",
+   "date": "2026-12-05"
   }
  ],
  "good": [],
@@ -113,43 +117,6 @@
   "Always include price or deals in hooks and tailor the tone to resonate with Gen Z"
  ],
  "last_packs": [
-  {
-   "product": "Double Sided Cooling Blanket",
-   "angle": "Surviving sweaty UK nights on a student budget",
-   "hooks": [
-    "POV: £8.61 for actually SLEEPING tonight",
-    "£12 for a freezing bed tonight",
-    "Under a tenner to stop sweating",
-    "£9 to finally sleep through tonight",
-    "Your room's a sauna for £8"
-   ],
-   "slide2": "Legs hanging out the duvet. Window wide open. Scrolling TikTok at 4AM because you're too warm to sleep.",
-   "slide3": "You just need something light that actually breathes instead of trapping all your body heat.",
-   "slide4": "This £8.61 cooling blanket has sold 1.9k times this week alone for keeping summer nights manageable.",
-   "slide5": "It's in the orange cart.",
-   "caption": "#ad Never sleeping sticky again. £8.61 on the shop.\n\n#tiktokshopuk #coolingblanket #studentroom #bedroomdecor",
-   "hashtags": [
-    "#tiktokshopuk",
-    "#coolingblanket",
-    "#studentroom",
-    "#bedroomdecor"
-   ],
-   "prompt_slide1": "Hyperrealistic photo shot on iPhone, messy UK student bedroom at night, blue glow from a smartphone on the sheets, portrait 9:16, no text, no faces, leave empty space in the top 15% and bottom 25% for captions.",
-   "prompt_slide2": "Hyperrealistic photo shot on iPhone, close-up of a duvet and pillows in a UK uni room, warm string lights in the background, portrait 9:16, no text, no faces, leave empty space in the top 15% and bottom 25% for captions.",
-   "prompt_slide3": "Hyperrealistic photo shot on iPhone, minimalist bed setup with grey sheets, soft morning light coming through a UK apartment window, portrait 9:16, no text, no faces, leave empty space in the top 15% and bottom 25% for captions.",
-   "prompt_slide4": "Hyperrealistic photo shot on iPhone, cosy aesthetic bedroom setup, place the attached product photo unchanged into the scene neatly folded on the end of the bed with realistic scale and shadows, portrait 9:16, no text, no faces, leave empty space in the top 15% and bottom 25% for captions.",
-   "watch_out": "Do not make medical claims about insomnia or temperature regulation. Stick strictly to cooling and comfort.",
-   "_meta": {
-    "price": "£8.61",
-    "sales_7d": 1880.0,
-    "total_sales": 20400.0,
-    "note": "",
-    "why": "The Double Sided Cooling Blanket at £8.61 is a massive seller with great photo potential for cozy, snug bedroom setup carousels appealing to younger demographics seeking comfort.",
-    "source": "FindNiche UK ranking",
-    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e90474bc36af4cff89defd8ed7336a9d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=11205&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
-    "name": "Double Sided Cooling Blanket, 1 Count Summer Cold Air Conditioning Flannel Cozy Blanket, Lightweight Breathable Soft Cooling Blankets for Sleeping, Cozy Blanket Throw, Cozy Room Ac"
-   }
-  },
   {
    "product": "Luxurious Satin Pillowcases",
    "angle": "Struggling with morning bedhead and dry skin on a student budget",
@@ -333,6 +300,43 @@
     "source": "FindNiche UK ranking",
     "image": "https://p19-oec-eu-common-no.tiktokcdn-eu.com/tos-no1a-i-t5fjg24jzw-no/58e9223c198d42bdbdbd43a86edc1d72~tplv-t5fjg24jzw-resize-jpeg:800:800.jpeg?dr=11205&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
     "name": "Assorted Flavoured Cookie Pies for Cookie Lovers - Fresh Baked Product"
+   }
+  },
+  {
+   "product": "Creative Scene Sticker Book, 30pcs/set 3D Sticker Book",
+   "angle": "Selling the calm, low-stimulation offline unwind vibe for dark December evenings at just £2.83.",
+   "hooks": [
+    "If you're doomscrolling tonight, £2.83 fixes it",
+    "Cure your bedtime doomscrolling for £2.83",
+    "Ditch your phone tonight for £2.83",
+    "Your cosy evening screen detox costs £2.83",
+    "£2.83 cosy offline duvet day reset"
+   ],
+   "slide2": "Pitch black by 5pm. Mindless doomscrolling under the duvet. Brain totally fried, but you can't stop.",
+   "slide3": "Ditching the screen for a warm brew and peeling aesthetic 3D stickers in peace.",
+   "slide4": "A £2.83 3D scene sticker book. 2.4K people picked one up this week for quiet nights.",
+   "slide5": "It's £2.83 in the orange cart.",
+   "caption": "#ad Cosy offline evenings under the duvet for £2.83. Best way to actually switch off before bed.",
+   "hashtags": [
+    "#tiktokshopuk','#stickerbook','#cosyvibes','#offlinehobby'],'prompt_slide1':'Hyperrealistic, shot on iPhone, portrait 9:16, a cosy UK bedroom on a dark December evening, warm fairy lights, a cup of tea on a wooden bedside table, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+    "prompt_slide2':'Hyperrealistic, shot on iPhone, portrait 9:16, a glowing smartphone screen reflecting on hands under a duvet, dark UK bedroom, winter mood, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+    "prompt_slide3':'Hyperrealistic, shot on iPhone, portrait 9:16, a warm amber lamp lighting up a clean duvet, rainy UK window in the background, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+    "prompt_slide4':'Hyperrealistic, shot on iPhone, portrait 9:16, place the attached product photo unchanged with realistic scale and shadows onto a cosy white duvet next to a pastel water bottle, empty space in the top 15% and bottom 25%, no text, no people's faces.','watch_out':'Do not claim stickers cure anxiety, stress, or insomnia. Keep all claims grounded in cosy unwind time and quote the verified £2.83 price.'}```"
+   ],
+   "prompt_slide1": "Hyperrealistic, shot on iPhone, portrait 9:16, a cosy UK bedroom on a dark December evening, warm fairy lights, a cup of tea on a wooden bedside table, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+   "prompt_slide2": "Hyperrealistic, shot on iPhone, portrait 9:16, a glowing smartphone screen reflecting on hands under a duvet, dark UK bedroom, winter mood, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+   "prompt_slide3": "Hyperrealistic, shot on iPhone, portrait 9:16, a warm amber lamp lighting up a clean duvet, rainy UK window in the background, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+   "prompt_slide4": "Hyperrealistic, shot on iPhone, portrait 9:16, place the attached product photo unchanged with realistic scale and shadows onto a cosy white duvet next to a pastel water bottle, empty space in the top 15% and bottom 25%, no text, no people's faces.",
+   "watch_out": "Do not claim stickers cure anxiety, stress, or insomnia. Keep all claims grounded in cosy unwind time and quote the verified £2.83 price.",
+   "_meta": {
+    "price": "£2.83",
+    "sales_7d": 2430.0,
+    "total_sales": 7460.0,
+    "note": "",
+    "why": "Gen Z is embracing low-stimulation, cosy offline hobbies during dark December evenings. At only £2.83, these aesthetic 3D scene stickers look darling in still photos with a calm hook like 'my favourite £2.83 cosy evening unwind'.",
+    "source": "FindNiche UK ranking",
+    "image": "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c2ebbc3c59014305afbb4964fefb812e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=11205&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=e1be8f53&idc=no1a&from=1826719393",
+    "name": "Creative Scene Sticker Book, 30pcs/set 3D Sticker Book, DIY Decorative Sticker Book, DIY Decals for Water Bottle, Laptop, Phone Case"
    }
   }
  ],
